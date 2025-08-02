@@ -1,0 +1,10 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+    <ItemGroup>
+        <PackageReference Include="MediatR"/>
+        <PackageReference Include="Microsoft.Extensions.Hosting.Abstractions"/>
+    </ItemGroup>
+    <ItemGroup>
+        <ProjectReference Include="..\Application.Contracts\Application.Contracts.csproj"/>
+        <ProjectReference Include="..\Persistence.Contracts\Persistence.Contracts.csproj"/>
+    </ItemGroup>
+</Project>
